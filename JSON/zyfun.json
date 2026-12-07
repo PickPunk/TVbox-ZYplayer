@@ -373,15 +373,6 @@
       "isActive": true,
       "search": 1,
       "group": "18+",
-      "api": "https://91av.cyou/api.php/provide/vod",
-      "key": "91",
-      "type": 1,
-      "name": "🍊91"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
       "api": "https://jp98.vip/api.php/provide/vod/",
       "key": "98",
       "type": 1,
