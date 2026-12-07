@@ -74,7 +74,6 @@ var index_config_default = {
     { name: "🍏步步高", address: "https://api.yparse.com/api/json" },
     { name: "🍊CK", address: "https://ckzy.me/api.php/provide/vod/" },
     { name: "🍊19", address: "https://19q.cc/api.php/provide/vod" },
-    { name: "🍊91", address: "https://91av.cyou/api.php/provide/vod" },
     { name: "🍊98", address: "https://jp98.vip/api.php/provide/vod/" },
     { name: "🍊155", address: "https://155api.com/api.php/provide/vod" },
     { name: "🍊元力", address: "https://yuanlib.com/api.php/provide/vod/" },
