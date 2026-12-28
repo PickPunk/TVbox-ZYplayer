@@ -22,15 +22,6 @@
       "isActive": true,
       "search": 1,
       "group": "影视",
-      "api": "http://cj.lziapi.com/api.php/provide/vod/",
-      "key": "量子",
-      "type": 1,
-      "name": "🍏量子"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
       "api": "https://api.apibdzy.com/api.php/provide/vod/",
       "key": "百度",
       "type": 1,
@@ -67,15 +58,6 @@
       "isActive": true,
       "search": 1,
       "group": "影视",
-      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
-      "key": "樱花",
-      "type": 1,
-      "name": "🍏樱花"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
       "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "key": "无尽",
       "type": 1,
@@ -103,10 +85,10 @@
       "isActive": true,
       "search": 1,
       "group": "影视",
-      "api": "https://suoniapi.com/api.php/provide/vod",
-      "key": "索尼",
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "key": "优质",
       "type": 1,
-      "name": "🍏索尼"
+      "name": "🍏优质"
     },
     {
       "isActive": true,
@@ -121,16 +103,7 @@
       "isActive": true,
       "search": 1,
       "group": "影视",
-      "api": "https://cj.rycjapi.com/api.php/provide/vod",
-      "key": "如意",
-      "type": 1,
-      "name": "🍏如意"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
-      "api": "https://subocaiji.com/api.php/provide/vod/",
+      "api": "https://subocj.com/api.php/provide/vod",
       "key": "速播",
       "type": 1,
       "name": "🍏速播"
@@ -139,7 +112,7 @@
       "isActive": true,
       "search": 1,
       "group": "影视",
-      "api": "https://jszyapi.com/api.php/provide/vod/at/json",
+      "api": "https://jszyapicj.com/api.php/provide/vod",
       "key": "极速",
       "type": 1,
       "name": "🍏极速"
@@ -148,7 +121,7 @@
       "isActive": true,
       "search": 1,
       "group": "影视",
-      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "api": "https://apibfzy.com/api.php/provide/vod/",
       "key": "暴风",
       "type": 1,
       "name": "🍏暴风"
@@ -157,7 +130,7 @@
       "isActive": true,
       "search": 1,
       "group": "影视",
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
+      "api": "http://api.ffzyapi.com/api.php/provide/vod/",
       "key": "非凡",
       "type": 1,
       "name": "🍏非凡"
@@ -175,28 +148,10 @@
       "isActive": true,
       "search": 1,
       "group": "影视",
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/josn",
-      "key": "茅台",
-      "type": 1,
-      "name": "🍏茅台"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json",
+      "api": "https://api.dyttcj.com/api.php/provide/vod/",
       "key": "天堂",
       "type": 1,
       "name": "🍏天堂"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
-      "api": "https://caiji.xgzyapi.com/api.php/provide/vod/",
-      "key": "西瓜",
-      "type": 1,
-      "name": "🍏西瓜"
     },
     {
       "isActive": true,
@@ -247,42 +202,6 @@
       "isActive": true,
       "search": 1,
       "group": "影视",
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "key": "猫眼",
-      "type": 1,
-      "name": "🍏猫眼"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
-      "api": "https://api.ukuapi.com/api.php/provide/vod/",
-      "key": "优酷",
-      "type": 1,
-      "name": "🍏优酷"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
-      "key": "爱坤",
-      "type": 1,
-      "name": "🍏爱坤"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
-      "api": "https://www.moduzy.com/api.php/provide/vod",
-      "key": "魔都",
-      "type": 1,
-      "name": "🍏魔都"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
       "api": "https://api.juliang.live/api/provide/vod/",
       "key": "巨量",
       "type": 1,
@@ -328,28 +247,10 @@
       "isActive": true,
       "search": 1,
       "group": "影视",
-      "api": "https://www.ysxq.cc/api.php/provide/vod",
-      "key": "星球",
-      "type": 1,
-      "name": "🍏星球"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
       "api": "https://caiji.mgzyapi.com/api.php/provide/vod/",
       "key": "芒果",
       "type": 1,
       "name": "🍏芒果"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "影视",
-      "api": "https://api.yparse.com/api/json",
-      "key": "步步高",
-      "type": 1,
-      "name": "🍏步步高"
     },
     {
       "isActive": true,
@@ -364,24 +265,6 @@
       "isActive": true,
       "search": 1,
       "group": "18+",
-      "api": "https://19q.cc/api.php/provide/vod",
-      "key": "19",
-      "type": 1,
-      "name": "🍊19"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
-      "api": "https://jp98.vip/api.php/provide/vod/",
-      "key": "98",
-      "type": 1,
-      "name": "🍊98"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
       "api": "https://155api.com/api.php/provide/vod/",
       "key": "155",
       "type": 1,
@@ -391,28 +274,10 @@
       "isActive": true,
       "search": 1,
       "group": "18+",
-      "api": "https://yuanlib.com/api.php/provide/vod/",
-      "key": "元力",
-      "type": 1,
-      "name": "🍊元力"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
       "api": "https://xingba222.com/api.php/provide/vod",
       "key": "杏吧",
       "type": 1,
       "name": "🍊杏吧"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
-      "api": "https://f-1.cc/api.php/provide/vod",
-      "key": "看看",
-      "type": 1,
-      "name": "🍊看看"
     },
     {
       "isActive": true,
@@ -472,15 +337,6 @@
       "isActive": true,
       "search": 1,
       "group": "18+",
-      "api": "https://lbapi9.com/api.php/provide/vod/at/json",
-      "key": "乐播",
-      "type": 1,
-      "name": "🍊乐播"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
       "api": "http://fhapi9.com/api.php/provide/vod",
       "key": "番号",
       "type": 1,
@@ -494,15 +350,6 @@
       "key": "玉兔",
       "type": 1,
       "name": "🍊玉兔"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
-      "api": "https://xyezy.com/api.php/provide/vod",
-      "key": "星夜",
-      "type": 1,
-      "name": "🍊星夜"
     },
     {
       "isActive": true,
@@ -562,15 +409,6 @@
       "isActive": true,
       "search": 1,
       "group": "18+",
-      "api": "https://api.souavzyw.net/api.php/provide/vod/",
-      "key": "搜片",
-      "type": 1,
-      "name": "🍊搜片"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
       "api": "https://api.douapi.cc/api.php/provide/vod/",
       "key": "豆豆",
       "type": 1,
@@ -598,19 +436,10 @@
       "isActive": true,
       "search": 1,
       "group": "18+",
-      "api": "https://hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json",
+      "api": "https://hsckzy001.com/api.php/provide/vod/",
       "key": "黄仓",
       "type": 1,
       "name": "🍊黄仓"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
-      "api": "https://xxavs.com/api.php/provide/vod/at/json",
-      "key": "湿园",
-      "type": 1,
-      "name": "🍊湿园"
     },
     {
       "isActive": true,
@@ -634,7 +463,7 @@
       "isActive": true,
       "search": 1,
       "group": "18+",
-      "api": "https://aosikazy4.com/api.php/provide/vod/",
+      "api": "https://aosikazy.com/api.php/provide/vod/",
       "key": "奥斯卡",
       "type": 1,
       "name": "🍊奥斯卡"
@@ -643,16 +472,7 @@
       "isActive": true,
       "search": 1,
       "group": "18+",
-      "api": "https://www.jingpinx.com//api.php/provide/vod/",
-      "key": "精品",
-      "type": 1,
-      "name": "🍊精品✈"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
-      "api": "https://shayuapi.com/api.php/provide/vod/",
+      "api": "https://www.shayuzy.com/api.php/provide/vod/",
       "key": "鲨鱼",
       "type": 1,
       "name": "🍊鲨鱼✈"
@@ -661,19 +481,10 @@
       "isActive": true,
       "search": 1,
       "group": "18+",
-      "api": "https://apilj.com/api.php/provide/vod/at/json/",
+      "api": "https://lajiaozy.com/api.php/provide/vod/",
       "key": "辣椒",
       "type": 1,
       "name": "🍊辣椒✈"
-    },
-    {
-      "isActive": true,
-      "search": 1,
-      "group": "18+",
-      "api": "https://Naixxzy.com/api.php/provide/vod/",
-      "key": "奶香",
-      "type": 1,
-      "name": "🍊奶香✈"
     }
   ],
   "tbl_iptv": [
