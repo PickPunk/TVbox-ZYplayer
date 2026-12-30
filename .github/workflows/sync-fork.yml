@@ -30,15 +30,16 @@ jobs:
           set -euo pipefail
 
           # 1. 浅克隆上游
-          git clone --depth 1 https://github.com/Darklessing/catvod.git temp-upstream
+          git clone --depth 1 https://github.com/woleigedouer/CatPawOpen.git temp-upstream
 
           # 2. 记录上游 commit 短 hash（写进 commit message，方便追溯）
           UPSTREAM_SHA=$(git -C temp-upstream rev-parse --short HEAD)
 
           # 3. 拷贝文件到目标目录（上游文件缺失会直接 fail，不会产生脏提交）
           mkdir -p Node
-          cp temp-upstream/douer/index.js     Node/index.js
-          cp temp-upstream/douer/index.js.md5 Node/index.js.md5
+          cp temp-upstream/dist/dist.zip     Node/dist.zip
+          cp temp-upstream/dist/index.js     Node/index.js
+          cp temp-upstream/dist/index.js.md5 Node/index.js.md5
 
           # 4. 清理临时文件
           rm -rf temp-upstream
@@ -47,8 +48,8 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          # 6. 精确 stage 这两个文件（避免误提交 Node/ 下的其他改动）
-          git add Node/index.js Node/index.js.md5
+          # 6. 精确 stage 这三个文件（避免误提交 Node/ 下的其他改动）
+          git add Node/dist.zip Node/index.js Node/index.js.md5
 
           # 7. 无变化直接跳过
           if git diff --staged --quiet; then
